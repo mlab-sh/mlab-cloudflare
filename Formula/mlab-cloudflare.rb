@@ -1,26 +1,26 @@
 class MlabCloudflare < Formula
   desc "CLI over the Cloudflare API, for read-only account audit"
   homepage "https://github.com/mlab-sh/mlab-cloudflare"
-  version "1.0.0"
+  version "1.0.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/mlab-sh/mlab-cloudflare/releases/download/v#{version}/mlab-cloudflare-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "74d71e2668babf0f52cad194ab2123123bfab7359ce9721d15595d4e1fa24e09"
+      sha256 "a98a6fc10aa21cc4d88a75cf6c34e1efe16bd50c952c4191738fc8deaa8ec957"
     else
       url "https://github.com/mlab-sh/mlab-cloudflare/releases/download/v#{version}/mlab-cloudflare-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "dd73be61eb9fcf408081a0a5110357d4735da3e07c20f736d287290c14ae5b64"
+      sha256 "e937b664550dc0162233ef11c55d0b806eaf8d145ec84aa045e8c638f254f887"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/mlab-sh/mlab-cloudflare/releases/download/v#{version}/mlab-cloudflare-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "679fc5a73073c05473a08cbf2cee8e710c3eafe372233081d9665fc9a6231381"
+      sha256 "4be79268a9c604531f0fa6c246147861d03cb3185dae1d7e35986a679e2b6b00"
     elsif Hardware::CPU.arm?
       url "https://github.com/mlab-sh/mlab-cloudflare/releases/download/v#{version}/mlab-cloudflare-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d191d801650a1290b0c52b1c3bb355a98ab91495b93a86ec108089292ed0367a"
+      sha256 "85137943998a968f176ac3ef1b3be19ce5cdf205dd9b75c7673eeb70164104b6"
     end
   end
 
